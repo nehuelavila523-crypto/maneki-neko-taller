@@ -1,0 +1,28 @@
+# Obsidian: estado local de cada uno
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/
+
+# Lo pesado va al Drive, no al repo
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.mp4
+*.mov
+*.zip
+bocetos/**/*.html
+bocetos/**/entrega/
+
+# Lo que generan las skills
+.shots/
+node_modules/
+dist/
+.next/
+.astro/
+
+# Sistema
+.DS_Store
+Thumbs.db
+.claude/settings.local.json

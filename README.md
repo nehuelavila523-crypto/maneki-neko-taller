@@ -1,0 +1,97 @@
+# 🐈 El taller de Maneki Neko — instalación
+
+**Este documento es el guion de instalación.** Está escrito para que **Claude Code lo ejecute** en la
+compu de un socio *(la primera vez, Tiziano)*. Cada paso dice quién lo hace:
+`[CLAUDE]` lo hace el asistente; `[TIZIANO]` lo hace la persona. En los pasos `[TIZIANO]`, **detenete,
+pedilo con palabras simples y esperá la confirmación.**
+
+> **Qué queda instalado:** una carpeta que es a la vez **bóveda de Obsidian** y **proyecto de Claude**,
+> con las reglas del taller (`CLAUDE.md`), las skills para los bocetos (`.claude/skills/`), la nota del
+> proyecto y el primer boceto para arrancar.
+
+---
+
+## 0 · Antes de empezar `[TIZIANO]`
+- [ ] **La app de Claude** instalada *(claude.ai/download)*, con **plan pago** y la sesión iniciada con
+      **tu propia cuenta**. Se usa la pestaña **Code**.
+- [ ] **Obsidian** instalado *(obsidian.md)*.
+- [ ] **Una cuenta de GitHub** y la **invitación al repo aceptada** *(llega por mail o en
+      github.com/notifications)*. El repo es privado: sin la invitación no se puede bajar.
+
+### Cómo se arranca *(la primera vez)*
+1. Abrí la app de Claude → pestaña **Code** → elegí la carpeta **Documentos**.
+2. Pegá este mensaje:
+   > *«Cloná https://github.com/nehuelavila523-crypto/maneki-neko-taller adentro de esta carpeta. Si
+   > git no está instalado, decime cómo instalarlo. Cuando termine, decime que abra una sesión nueva
+   > en la carpeta `maneki-neko-taller`.»*
+3. Si se abre el navegador para entrar a GitHub, iniciá sesión: es el permiso para bajar el repo privado.
+4. **Abrí una sesión nueva de Code en la carpeta `Documentos\maneki-neko-taller`** y escribí:
+   > *«Leé el README y seguí la instalación.»*
+
+> **Claude Code:** si estás leyendo esto desde una sesión abierta en otra carpeta, frená y pedí el paso 4.
+> Las skills y `CLAUDE.md` solo se cargan si la sesión está abierta **en la carpeta del taller**.
+
+---
+
+## 1 · Revisar que esté todo `[CLAUDE]`
+Verificá y mostrá una tabla con ✅ o ❌:
+
+| Qué | Dónde |
+|---|---|
+| Las reglas del taller | `CLAUDE.md` |
+| La nota del proyecto | `proyectos/maneki-neko.md` |
+| El primer boceto | `bocetos/aurelia/aurelia.md` |
+| El ejemplo de método | `bocetos/ejemplos/berenice-v2-metodo.md` |
+| 3 plantillas | `templates/` *(boceto, proyecto, bitácora)* |
+| **7 skills** | `.claude/skills/` *(awwwards, jury, no-ai-slop, obsidian-markdown, obsidian-notes, obsidian-canvas, obsidian-bases)*, cada una con su `SKILL.md` |
+
+**Prueba de que las skills se cargaron:** fijate si `awwwards` y `jury` figuran entre tus skills
+disponibles en esta sesión. Si no figuran, la sesión está abierta en otra carpeta: volvé al paso 4 del 0.
+
+## 2 · Node para los scripts de las skills `[CLAUDE]` + `[TIZIANO]`
+`/awwwards` y `/jury` usan scripts de Node 20 o más nuevo para sacar capturas y auditar el boceto.
+1. `[CLAUDE]` Corré `node -v`.
+2. Si no está o es menor a 20: pedile a Tiziano permiso para instalar Node LTS
+   *(en Windows: `winget install OpenJS.NodeJS.LTS`)* y, después, que **cierre y vuelva a abrir la app**.
+3. **No instales nada más ahora.** Lo que cada skill necesite *(Playwright, el navegador para las
+   capturas)* lo pide ella cuando se usa por primera vez, y se aprueba en ese momento.
+
+## 3 · Abrir la bóveda en Obsidian `[TIZIANO]`
+En Obsidian: **Abrir carpeta como bóveda** → `Documentos\maneki-neko-taller`.
+Si pregunta por los plugins o por «confiar en el autor», decí que sí: la bóveda no trae plugins de terceros.
+
+## 4 · El nombre del asistente `[CLAUDE]` + `[TIZIANO]`
+Preguntale a Tiziano cómo quiere que te llames *(si no se le ocurre, proponé tres nombres)* y anotalo
+en `CLAUDE.md`, sección «Cómo trabajamos».
+
+## 5 · La prueba `[TIZIANO]` + `[CLAUDE]`
+Tiziano escribe:
+> *«Armame la bitácora de hoy y anotá que instalé el taller.»*
+
+| Resultado | Qué significa |
+|---|---|
+| ✅ Aparece `bitacora/AAAA-MM-DD.md` con la plantilla y la sección «🔗 Relacionado» | **Instalación exitosa** |
+| ❌ Responde sin crear nada | La sesión no está en la carpeta del taller: volver al paso 4 del 0 |
+
+## 6 · Cómo compartimos los cambios `[CLAUDE]` *(explicáselo a Tiziano)*
+La bóveda se comparte por GitHub. Es simple:
+- **Al empezar a trabajar:** *«traé lo nuevo»* → `git pull`.
+- **Al terminar:** *«subí lo de hoy»* → `git add`, un commit que diga qué se hizo en castellano, y `git push`.
+- **Las fotos, los HTML terminados y los videos no se suben** *(el `.gitignore` los deja afuera)*: van a la
+  carpeta de Maneki Neko en el Drive, y en la nota queda el link.
+- Si `git pull` avisa de un conflicto, **no lo resuelvas solo**: mostrale a Tiziano qué choca y que decida.
+
+## 7 · Y ahora, el boceto `[TIZIANO]`
+Abrí `bocetos/aurelia/aurelia.md`: ahí está todo lo que tiene que tener, las preguntas para responder
+antes y el mensaje para arrancar con `/awwwards`. **Anotá las horas de cada parte**, también lo que trabe.
+
+---
+
+## Si usás claude.ai en el navegador en vez de la app
+Las skills no se cargan solas. Hay que subirlas a mano: **Configuración → Capacidades → Skills →
+Subir**, una por una, comprimiendo cada carpeta de `.claude/skills/` en un `.zip`. Funciona, pero los
+scripts de `/awwwards` y `/jury` *(capturas)* no corren en el navegador. **Para los bocetos, la app con
+la pestaña Code es el camino.**
+
+## Licencias
+Las skills de terceros son MIT y traen su `LICENSE` en la carpeta → [THIRD_PARTY.md](THIRD_PARTY.md).
