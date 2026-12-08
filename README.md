@@ -43,7 +43,7 @@ Verificá y mostrá una tabla con ✅ o ❌:
 | El primer boceto | `bocetos/aurelia/aurelia.md` |
 | El ejemplo de método | `bocetos/ejemplos/berenice-v2-metodo.md` |
 | 3 plantillas | `templates/` *(boceto, proyecto, bitácora)* |
-| **7 skills** | `.claude/skills/` *(awwwards, jury, no-ai-slop, obsidian-markdown, obsidian-notes, obsidian-canvas, obsidian-bases)*, cada una con su `SKILL.md` |
+| **8 skills** | `.claude/skills/` *(awwwards, jury, novedades-maneki, no-ai-slop, obsidian-markdown, obsidian-notes, obsidian-canvas, obsidian-bases)*, cada una con su `SKILL.md` |
 
 **Prueba de que las skills se cargaron:** fijate si `awwwards` y `jury` figuran entre tus skills
 disponibles en esta sesión. Si no figuran, la sesión está abierta en otra carpeta: volvé al paso 4 del 0.
@@ -81,7 +81,20 @@ La bóveda se comparte por GitHub. Es simple:
   carpeta de Maneki Neko en el Drive, y en la nota queda el link.
 - Si `git pull` avisa de un conflicto, **no lo resuelvas solo**: mostrale a Tiziano qué choca y que decida.
 
-## 7 · Y ahora, el boceto `[TIZIANO]`
+## 7 · Las novedades, a la mañana y a la noche `[CLAUDE]` + `[TIZIANO]`
+La skill `novedades-maneki` mira qué cambió en el [tablero](https://claude.ai/artifact/Cv16AHYLpemGuekzGCdUd1)
+y en este repo, y lo anota en `estado/novedades.md` *(local, no se sube)*.
+1. `[CLAUDE]` Probala una vez: corré la skill. La primera vez solo guarda el punto de partida.
+   Si no podés leer el tablero, pedile a Tiziano que lo abra una vez en el navegador con su cuenta, y si
+   sigue sin acceso, que le avise a Franco.
+2. `[TIZIANO]` En la app de Claude, crear una **tarea programada** *(en la barra de la izquierda:
+   «Programadas» → «Nueva»)*:
+   - **Carpeta:** `Documentos\maneki-neko-taller`
+   - **Cuándo:** todos los días a las **9:00 y a las 21:00** *(o los horarios que le sirvan)*
+   - **Qué hace:** *«Corré la skill novedades-maneki.»*
+3. La tarea corre **solo con la compu prendida**. Si estaba apagada, corre cuando se prende.
+
+## 8 · Y ahora, el boceto `[TIZIANO]`
 Abrí `bocetos/aurelia/aurelia.md`: ahí está todo lo que tiene que tener, las preguntas para responder
 antes y el mensaje para arrancar con `/awwwards`. **Anotá las horas de cada parte**, también lo que trabe.
 

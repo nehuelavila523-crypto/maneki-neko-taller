@@ -70,6 +70,8 @@ Se cargan solas al abrir esta carpeta en la pestaña **Code** de la app de Claud
 - **awwwards** — arma el boceto: concepto, dirección de arte, tipografía, movimiento y QA en el navegador.
   En un boceto, **sin loader ni WebGL pesado** y **sin páginas internas**: es una sola página local.
 - **jury** — puntúa el boceto como un jurado y devuelve los arreglos en orden. Se pasa antes de entregarlo.
+- **novedades-maneki** — mira qué cambió en el tablero de Maneki Neko y en este repo, y lo anota en
+  `estado/novedades.md` *(local)*. La corre una tarea programada a la mañana y a la noche, o se pide con «novedades».
 - **no-ai-slop** — revisa que los textos del boceto no suenen a IA *(pensada para inglés; los patrones sirven igual)*.
 - **obsidian-markdown**, **obsidian-notes**, **obsidian-canvas**, **obsidian-bases** — para escribir bien en la bóveda.
 

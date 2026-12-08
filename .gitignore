@@ -1,3 +1,6 @@
+# Lo local de cada uno: novedades y la foto del tablero
+estado/
+
 # Obsidian: estado local de cada uno
 .obsidian/workspace*.json
 .obsidian/cache
