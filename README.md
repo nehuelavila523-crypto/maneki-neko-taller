@@ -83,10 +83,11 @@ La bóveda se comparte por GitHub. Es simple:
 
 ## 7 · Las novedades, a la mañana y a la noche `[CLAUDE]` + `[TIZIANO]`
 La skill `novedades-maneki` mira qué cambió en el [tablero](https://claude.ai/artifact/Cv16AHYLpemGuekzGCdUd1)
-y en este repo, y lo anota en `estado/novedades.md` *(local, no se sube)*.
+y en este repo, y lo anota en `estado/novedades.md` *(local, no se sube)*. El tablero lo lee de
+`tablero/tablero.md`, la copia que actualiza la Vega de Franco a las 9 y a las 21.
 1. `[CLAUDE]` Probala una vez: corré la skill. La primera vez solo guarda el punto de partida.
-   Si no podés leer el tablero, pedile a Tiziano que lo abra una vez en el navegador con su cuenta, y si
-   sigue sin acceso, que le avise a Franco.
+   El tablero se lee de `tablero/tablero.md`, una copia que se actualiza sola: **no intentes abrir el
+   tablero original**, porque desde otra cuenta sus datos no se pueden leer.
 2. `[TIZIANO]` En la app de Claude, crear una **tarea programada** *(en la barra de la izquierda:
    «Programadas» → «Nueva»)*:
    - **Carpeta:** `Documentos\maneki-neko-taller`
