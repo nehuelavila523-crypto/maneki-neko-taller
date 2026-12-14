@@ -1,6 +1,6 @@
 ---
 tags: [referencia]
-fecha: 2026-12-10
+fecha: 2026-12-14
 ---
 # 🗂️ El tablero de Maneki Neko (copia)
 
@@ -8,9 +8,9 @@ fecha: 2026-12-10
 > La actualiza la tarea de Vega en la compu de Franco a las 9 y a las 21. **No se edita a mano:** los cambios se
 > hacen en el tablero. ✂️ Tope 40.000 caracteres: si se pasa, las notas de «Hecho» se recortan a 200.
 
-**Actualizado:** 2026-12-10 · 23 tarjetas
+**Actualizado:** 2026-12-14 09:07 · 23 tarjetas
 
-## 📋 Por hacer (9)
+## 📋 Por hacer (8)
 - **Registrar el dominio** · Franco · Marca `t03`
   - manekineko.ar ($25.500 por año) o manekinekodigital.com.ar ($8.500), en nic.ar con clave fiscal.
 - **Abrir la cuenta @manekinekodigital** · Franco · Marca `t04`
@@ -25,8 +25,6 @@ fecha: 2026-12-10
   - A partir del boceto de Berenice, con la carta leída de una planilla.
 - **Primera tanda de visitas con el boceto** · Lautaro · Venta `t12`
   - Después del primer boceto de Tiziano.
-- **Instalar el taller de Maneki Neko (repo con las skills)** · Tiziano · Técnica · 📅 2026-12-10 `t23`
-  - Repo privado: https://github.com/nehuelavila523-crypto/maneki-neko-taller. Aceptar la invitación de GitHub, abrir la app de Claude → Code y seguir el README: su Claude hace la instalación solo. Prueba final: «Armame la bitácora de hoy y anotá que instalé el taller». Falta que Franco pase su usuario de GitHub para invitarlo.
 
 ## 🔨 En progreso (5)
 - **Identidad visual (Behance): cerrar con Vitória Lemos** · Franco · Marca · 📅 2026-12-15 `t06`
@@ -44,7 +42,7 @@ fecha: 2026-12-10
 - **Armar el servicio: tarjeta de sellos digital** · Vega · Técnica `t21`
   - 03/12: prototipo andando en el número de Vega (11 2777-1838). Mandá «SELLO» y el código del día (lo pasá Franco), o «MIS SELLOS». Prueba: 3 sellos = un café de regalo, varios por día. Probá desde tu celular y anotá acá qué no se entiende. Se apaga el 17/12.
 
-## ✅ Hecho (8)
+## ✅ Hecho (9)
 - **Llamada con Tiziano: próximos pasos** · Franco · Equipo · 📅 2026-12-03 `t01`
   - Hecha el 3/12. Acuerdos: Tiziano le da 2 a 3 horas por semana; reunión los jueves de 9 a 10, y después trabaja esa mañana. Le entusiasman más los bocetos; su experiencia es la edición de video y quiere aprender. Hoja: https://claude.ai/artifact/5a1udQm3jHo3vneCWPjcQD
 - **Elegir el comercio para el primer boceto de Tiziano** · Franco · Venta · 📅 2026-12-03 `t02`
@@ -59,6 +57,8 @@ fecha: 2026-12-10
 - **Plan de marketing en 8 fases y FODA** · Vega · Marca `t17`
 - **Comparar las propuestas de Behance y elegir diseñador** · Franco · Marca · 📅 2026-12-15 `t18`
   - 03/12: Franco charló con Vitória y con Juliana y eligió a Juliana Gutierrez (Buenos Aires, FADU + especialización en marcas UBA, US$100).
+- **Instalar el taller de Maneki Neko (repo con las skills)** · Tiziano · Técnica · 📅 2026-12-10 `t23`
+  - 10/12: instalado. Su Claude ya tiene nombre y armó la primera bitácora. El tablero original no se puede leer desde su cuenta (es de la organización de Franco): la skill de novedades lee la copia tablero/tablero.md del repo, que actualiza la Vega de Franco a las 9 y a las 21.
 
 ## 🔗 Relacionado
 - [[maneki-neko]] · [[_moc-bocetos]]
