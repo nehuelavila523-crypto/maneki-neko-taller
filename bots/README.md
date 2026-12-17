@@ -7,6 +7,11 @@
 > **Con Claude:** abrí una sesión en la carpeta del taller y decí *«quiero armar un bot de WhatsApp»*. La skill
 > `armar-bot-whatsapp` te lleva por estos pasos.
 
+> [!important] **Por ahora, el servidor y n8n los arma Franco** *(decisión del 17/12)*. Los pasos **5, 6 y 7** y el encendido
+> del paso 9 los hace él *(con su asistente)*. Vos hacés el relevamiento, la propuesta, la planilla, la config del cliente
+> *(grupo, tareas, recordatorios en el JSON)*, la semana de prueba y la entrega. Las plantillas están igual, para que
+> entiendas cómo funciona y, más adelante, lo puedas hacer vos.
+
 ## Antes de empezar: tres reglas
 1. **Nada va al cliente sin que lo vea Franco:** ni la propuesta, ni el precio, ni el bot andando en su grupo.
 2. **El bot usa siempre un chip propio.** Nunca el número personal de nadie, ni el del dueño.
@@ -99,7 +104,8 @@ mensajes que recibe.
 
 ## Si lo vendés y lo armás vos
 - Corre el reparto que charlamos: **20 % de la venta** a quien la cierra y **35 % de construcción** a quien lo arma.
-- **El acceso al servidor y a n8n lo da Franco**, con una llave SSH tuya *(nunca se comparte la de otro)*.
+- **Por ahora el servidor y n8n los hace Franco.** Le pasás el relevamiento, la planilla y el JSON de recordatorios listos;
+  él crea la instancia, el flujo y el cron. Si más adelante se abre el acceso, va con una llave SSH tuya.
 - Anotá las horas de cada paso en la bitácora, como con los bocetos: así sabemos cuánto cuesta armar uno.
 
 ## 🔗 Relacionado

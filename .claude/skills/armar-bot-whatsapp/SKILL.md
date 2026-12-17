@@ -22,7 +22,8 @@ Todo el método está en `bots/` de este taller. **Leé `bots/README.md` entero 
 - **Usar un número personal** para el bot.
 - **Mandar algo al cliente** *(propuesta, precio, bot encendido en su grupo)* sin el OK de Franco.
 - **Poner lo programado en n8n:** recordatorios y avisos van con cron en el servidor.
-- Tocar el servidor sin acceso propio: la llave SSH es de cada uno y el acceso lo da Franco.
+- **Tocar el servidor o n8n.** Por ahora esa parte la hace Franco *(pasos 5, 6, 7 y el encendido del 9)*. Vos dejás listo
+  para pasarle: el relevamiento, la planilla del cliente y el `recordatorios` en JSON, probado con `--probar`.
 
 ## Si algo falla
 Mirá la tabla «Lo que ya se sabe que falla» del README antes de diagnosticar. Lo más común: **el número se
