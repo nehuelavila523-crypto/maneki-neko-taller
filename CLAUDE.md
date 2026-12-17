@@ -78,6 +78,7 @@ Se cargan solas al abrir esta carpeta en la pestaña **Code** de la app de Claud
   Solo canales públicos: nada de cookies ni logins *(ver README, paso 10)*.
 - **acompanar-la-creatividad** — acompaña un boceto o una idea trabada **sin hacerla por vos**: pone la pregunta, la
   restricción o el desvío.
+- **armar-bot-whatsapp** — arma, entrega y mantiene el bot de WhatsApp de un cliente. Todo el método está en `bots/`.
 - **aprender-cualquier-tema** — enseña un tema nuevo con preguntas y repaso espaciado, no con explicaciones largas.
 - **lemo-opuscar** — cortos animados hechos con código, en 99 estilos, con música y voz. Para la portada en video de
   cada web y los videos de Maneki Neko. La biblioteca vive en `~/lemo-opuscar`, **fija en una versión revisada**: no la

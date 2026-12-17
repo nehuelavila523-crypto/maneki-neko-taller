@@ -1,0 +1,19 @@
+# Única salida pública: que n8n pueda MANDAR mensajes por cada instancia. Todo lo demás da 404.
+# <dominio>: el del servidor. Sin dominio propio sirve <ip-con-guiones>.sslip.io (HTTPS automático de Let's Encrypt).
+<dominio> {
+	# Un bloque por cliente: solo POST a sendText de SU instancia, con su token agregado acá (n8n no lo conoce).
+	@cliente1 {
+		method POST
+		path /{$SEG_CLIENTE1}/message/sendText/cliente1
+	}
+	handle @cliente1 {
+		uri strip_prefix /{$SEG_CLIENTE1}
+		reverse_proxy api:8080 {
+			header_up apikey {$TOKEN_CLIENTE1}
+		}
+	}
+
+	handle {
+		respond 404
+	}
+}

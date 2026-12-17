@@ -1,0 +1,46 @@
+# Evolution API + Caddy para los bots de Maneki Neko. Plantilla sacada del servidor que anda desde el 09/11/2026.
+# La API escucha SOLO en 127.0.0.1: se entra por SSH. Desde internet solo se ve lo que Caddy deja pasar.
+# Va en /opt/evolution/ junto con .env, .caddy.env y Caddyfile. Arrancar: docker compose up -d
+services:
+  api:
+    container_name: evolution_api
+    image: evoapicloud/evolution-api:v2.3.7   # fija: probar una versión nueva en una instancia de prueba antes
+    restart: always
+    depends_on: [redis, postgres]
+    ports: ["127.0.0.1:8080:8080"]
+    env_file: .env
+    volumes: [evolution_instances:/evolution/instances]
+    mem_limit: 512m
+  redis:
+    container_name: evolution_redis
+    image: redis:7-alpine
+    restart: always
+    command: redis-server --appendonly yes --maxmemory 64mb --maxmemory-policy allkeys-lru
+    volumes: [evolution_redis:/data]
+  postgres:
+    container_name: evolution_postgres
+    image: postgres:15-alpine
+    restart: always
+    env_file: .env
+    environment:
+      POSTGRES_DB: evolution
+      POSTGRES_USER: evolution
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    command: postgres -c shared_buffers=64MB -c max_connections=50
+    volumes: [postgres_data:/var/lib/postgresql/data]
+  caddy:
+    container_name: evolution_caddy
+    image: caddy:2-alpine
+    restart: always
+    depends_on: [api]
+    ports: ["80:80", "443:443"]
+    env_file: .caddy.env
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+    mem_limit: 128m
+volumes:
+  caddy_data:
+  evolution_instances:
+  evolution_redis:
+  postgres_data:

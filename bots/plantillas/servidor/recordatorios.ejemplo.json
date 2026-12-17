@@ -1,0 +1,20 @@
+{
+  "instancia": "cliente1",
+  "grupo": "<ID del grupo>@g.us",
+  "planilla": "https://docs.google.com/spreadsheets/d/<id>/edit",
+  "zona": "America/Argentina/Buenos_Aires",
+  "desde": "2027-01-04",
+  "por_dia": {
+    "0": ["Estantes bajo la cafetera", "Contar leche, café y frutas", "Pasar el pedido al encargado"],
+    "1": ["Heladera: limpiar y ordenar"],
+    "2": ["Arriba de la cafetera"],
+    "3": ["Contar leche, café y frutas"],
+    "4": ["Interior de los muebles"],
+    "5": ["Dispenser de agua: limpieza profunda"],
+    "6": []
+  },
+  "fechas": {
+    "2027-01-08": ["Producción especial: 25 rodajas de naranja deshidratada"]
+  },
+  "mapa_los_lunes": true
+}

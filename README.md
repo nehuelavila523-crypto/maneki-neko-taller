@@ -43,7 +43,7 @@ Verificá y mostrá una tabla con ✅ o ❌:
 | El primer boceto | `bocetos/aurelia/aurelia.md` |
 | El ejemplo de método | `bocetos/ejemplos/berenice-v2-metodo.md` |
 | 3 plantillas | `templates/` *(boceto, proyecto, bitácora)* |
-| **12 skills** | `.claude/skills/` *(acompanar-la-creatividad, agent-reach, aprender-cualquier-tema, awwwards, jury, lemo-opuscar, novedades-maneki, no-ai-slop, obsidian-markdown, obsidian-notes, obsidian-canvas, obsidian-bases)*, cada una con su `SKILL.md` |
+| **13 skills** | `.claude/skills/` *(acompanar-la-creatividad, agent-reach, aprender-cualquier-tema, armar-bot-whatsapp, awwwards, jury, lemo-opuscar, novedades-maneki, no-ai-slop, obsidian-markdown, obsidian-notes, obsidian-canvas, obsidian-bases)*, cada una con su `SKILL.md` |
 
 **Prueba de que las skills se cargaron:** fijate si `awwwards` y `jury` figuran entre tus skills
 disponibles en esta sesión. Si no figuran, la sesión está abierta en otra carpeta: volvé al paso 4 del 0.
@@ -153,6 +153,12 @@ python -m venv ~/.agent-reach-venv
 - **Nunca `pip install agent-reach` a secas:** el paquete de PyPI con ese nombre es otro proyecto.
 - **No** corras `agent-reach setup`, `login`, `add` ni `browser`: piden las cookies de tus redes.
 - **La prueba** `[TIZIANO]`: *«buscá en YouTube un tutorial de GSAP ScrollTrigger y resumime el primero»*.
+
+---
+
+## 11 · Los bots de WhatsApp *(sumado el 17/12)*
+No hay nada que instalar: todo está en la carpeta **`bots/`** *(guía, relevamiento, entrega y plantillas)* y en la
+skill `armar-bot-whatsapp`. Para arrancar: *«quiero armar un bot de WhatsApp»*.
 
 ---
 
