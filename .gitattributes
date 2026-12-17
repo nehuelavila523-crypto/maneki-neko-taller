@@ -1,0 +1,2 @@
+# Los scripts de shell siempre con LF, si no, sh no los corre en Windows
+*.sh text eol=lf

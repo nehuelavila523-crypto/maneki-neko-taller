@@ -74,6 +74,12 @@ Se cargan solas al abrir esta carpeta en la pestaña **Code** de la app de Claud
   `estado/novedades.md` *(local)*. La corre una tarea programada a la mañana y a la noche, o se pide con «novedades».
 - **no-ai-slop** — revisa que los textos del boceto no suenen a IA *(pensada para inglés; los patrones sirven igual)*.
 - **obsidian-markdown**, **obsidian-notes**, **obsidian-canvas**, **obsidian-bases** — para escribir bien en la bóveda.
+- **lemo-opuscar** — cortos animados hechos con código, en 99 estilos, con música y voz. Para la portada en video de
+  cada web y los videos de Maneki Neko. La biblioteca vive en `~/lemo-opuscar`, **fija en una versión revisada**: no la
+  actualices ni la vuelvas a clonar sin charlarlo *(ver README, paso 9)*.
+
+**Plugin de esta carpeta:** **Ponytail** *(v5.4.0)* — hace que Claude escriba solo el código necesario. Se instala solo
+desde `.claude/settings.json` al abrir la carpeta; necesita Node.
 
 Si aparece una skill nueva: que sea del repositorio del autor original, que alguien la lea entera
 *(sobre todo si trae scripts)* y que se charle en el grupo antes de sumarla acá.

@@ -43,7 +43,7 @@ Verificá y mostrá una tabla con ✅ o ❌:
 | El primer boceto | `bocetos/aurelia/aurelia.md` |
 | El ejemplo de método | `bocetos/ejemplos/berenice-v2-metodo.md` |
 | 3 plantillas | `templates/` *(boceto, proyecto, bitácora)* |
-| **8 skills** | `.claude/skills/` *(awwwards, jury, novedades-maneki, no-ai-slop, obsidian-markdown, obsidian-notes, obsidian-canvas, obsidian-bases)*, cada una con su `SKILL.md` |
+| **9 skills** | `.claude/skills/` *(awwwards, jury, lemo-opuscar, novedades-maneki, no-ai-slop, obsidian-markdown, obsidian-notes, obsidian-canvas, obsidian-bases)*, cada una con su `SKILL.md` |
 
 **Prueba de que las skills se cargaron:** fijate si `awwwards` y `jury` figuran entre tus skills
 disponibles en esta sesión. Si no figuran, la sesión está abierta en otra carpeta: volvé al paso 4 del 0.
@@ -98,6 +98,39 @@ y en este repo, y lo anota en `estado/novedades.md` *(local, no se sube)*. El ta
 ## 8 · Y ahora, el boceto `[TIZIANO]`
 Abrí `bocetos/aurelia/aurelia.md`: ahí está todo lo que tiene que tener, las preguntas para responder
 antes y el mensaje para arrancar con `/awwwards`. **Anotá las horas de cada parte**, también lo que trabe.
+
+## 9 · Video y código liviano: Lemo-Opuscar y Ponytail *(sumados el 17/12)* `[CLAUDE]` + `[TIZIANO]`
+Si el taller ya estaba instalado, primero: *«traé lo nuevo»* → `git pull`. Después **cerrá la sesión y abrí una nueva
+en la carpeta del taller**, para que se carguen la skill y el plugin.
+
+**A · Ponytail** *(plugin; hace que Claude escriba solo el código necesario)*
+1. `[CLAUDE]` Corré `node -v`: Ponytail usa Node *(el mismo del paso 2)*.
+2. `[TIZIANO]` Al abrir la carpeta, la app pregunta si instalar el marketplace **ponytail** y el plugin
+   **ponytail@ponytail**: decí que sí. Viene fijo en la versión **v5.4.0** desde `.claude/settings.json`.
+3. `[CLAUDE]` Si no preguntó, escribí `/plugin` y fijate que figure **ponytail** activado.
+   No lo instales a nivel usuario: queda solo en esta carpeta.
+
+**B · Lemo-Opuscar** *(skill de cortos animados hechos con código)*
+La biblioteca es grande y, de fábrica, **se actualiza sola en cada uso**. La dejamos **fija en el commit `439b98a`**, el
+que se revisó. Por eso se clona a mano, sin la marca `lemo.managed`:
+1. `[CLAUDE]` Si `~/lemo-opuscar` no existe, en Git Bash:
+   ```sh
+   git clone --filter=blob:none --no-checkout https://github.com/lemomo-ai/lemo-opuscar.git ~/lemo-opuscar
+   cd ~/lemo-opuscar
+   MSYS_NO_PATHCONV=1 git sparse-checkout set --no-cone '/*' '!/styles/*/demo/' '!/styleboard/' '!/docs/readme/' '!/docs/cover.jpg' '!/styles/*/poster.jpg'
+   git checkout --detach 439b98a
+   ```
+   **No** corras `git config lemo.managed true`: esa marca es la que la hace actualizarse sola.
+2. `[CLAUDE]` Corré `sh .claude/skills/lemo-opuscar/scripts/setup.sh`. Tiene que terminar con `LIB=` y la ruta,
+   y listar lo que falte del sistema.
+3. `[TIZIANO]` Si falta algo, Claude te pide permiso para instalarlo con winget: **FFmpeg** *(`winget install Gyan.FFmpeg`)*
+   o **Python 3.12** *(`winget install Python.Python.3.12`)*. Después, cerrar y volver a abrir la app.
+4. `[CLAUDE]` Corré `sh .claude/skills/lemo-opuscar/scripts/setup.sh deps` *(tarda unos minutos la primera vez)*.
+   Voz y música *(`deps voice`, `deps music`)* recién cuando un video las necesite.
+5. **La prueba** `[TIZIANO]`: *«¿Qué estilos de video hay en Lemo-Opuscar?»* Si los lista, quedó.
+
+> **Los videos son de quien los hace, también los de clientes.** El código es MIT; las guías son CC BY-NC, con permiso
+> para películas propias y de clientes *(ver `LICENSE` en la carpeta de la skill)*.
 
 ---
 
