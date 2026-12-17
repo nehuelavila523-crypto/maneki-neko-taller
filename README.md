@@ -43,7 +43,7 @@ Verificá y mostrá una tabla con ✅ o ❌:
 | El primer boceto | `bocetos/aurelia/aurelia.md` |
 | El ejemplo de método | `bocetos/ejemplos/berenice-v2-metodo.md` |
 | 3 plantillas | `templates/` *(boceto, proyecto, bitácora)* |
-| **9 skills** | `.claude/skills/` *(awwwards, jury, lemo-opuscar, novedades-maneki, no-ai-slop, obsidian-markdown, obsidian-notes, obsidian-canvas, obsidian-bases)*, cada una con su `SKILL.md` |
+| **12 skills** | `.claude/skills/` *(acompanar-la-creatividad, agent-reach, aprender-cualquier-tema, awwwards, jury, lemo-opuscar, novedades-maneki, no-ai-slop, obsidian-markdown, obsidian-notes, obsidian-canvas, obsidian-bases)*, cada una con su `SKILL.md` |
 
 **Prueba de que las skills se cargaron:** fijate si `awwwards` y `jury` figuran entre tus skills
 disponibles en esta sesión. Si no figuran, la sesión está abierta en otra carpeta: volvé al paso 4 del 0.
@@ -131,6 +131,28 @@ que se revisó. Por eso se clona a mano, sin la marca `lemo.managed`:
 
 > **Los videos son de quien los hace, también los de clientes.** El código es MIT; las guías son CC BY-NC, con permiso
 > para películas propias y de clientes *(ver `LICENSE` en la carpeta de la skill)*.
+
+## 10 · Navegar: Claude en Chrome y Agent Reach *(sumados el 17/12)* `[CLAUDE]` + `[TIZIANO]`
+**A · Claude en Chrome** *(Claude usa tu Chrome: abre páginas, las lee, completa formularios)* `[TIZIANO]`
+1. En Chrome, buscá en la **Chrome Web Store** la extensión **Claude**, la oficial de **Anthropic**, e instalala.
+   Fijate que el autor diga Anthropic: hay copias.
+2. Iniciá sesión en la extensión con **la misma cuenta** de la app.
+3. En la app, pestaña Code, pedile: *«abrí google.com en Chrome»*. La primera vez pide permiso por cada sitio.
+> **Reglas:** Claude no escribe contraseñas ni datos de tarjeta, y no compra ni manda mensajes sin que lo confirmes.
+> **La app de escritorio ya trae su propio navegador** *(el panel de vista previa)*: para ver los bocetos alcanza con ese,
+> sin la extensión.
+
+**B · Agent Reach** *(YouTube, GitHub y la web pública, sin cuentas)* `[CLAUDE]`
+Fijo en el commit `3bf3f00`, el que se revisó. Necesita **Python 3.10 o más** *(el del paso 9 sirve)*. En Git Bash:
+```sh
+git clone https://github.com/Panniantong/Agent-Reach.git ~/.agent-reach-src
+git -C ~/.agent-reach-src checkout --detach 3bf3f00
+python -m venv ~/.agent-reach-venv
+~/.agent-reach-venv/Scripts/python -m pip install ~/.agent-reach-src
+```
+- **Nunca `pip install agent-reach` a secas:** el paquete de PyPI con ese nombre es otro proyecto.
+- **No** corras `agent-reach setup`, `login`, `add` ni `browser`: piden las cookies de tus redes.
+- **La prueba** `[TIZIANO]`: *«buscá en YouTube un tutorial de GSAP ScrollTrigger y resumime el primero»*.
 
 ---
 

@@ -74,6 +74,11 @@ Se cargan solas al abrir esta carpeta en la pestaña **Code** de la app de Claud
   `estado/novedades.md` *(local)*. La corre una tarea programada a la mañana y a la noche, o se pide con «novedades».
 - **no-ai-slop** — revisa que los textos del boceto no suenen a IA *(pensada para inglés; los patrones sirven igual)*.
 - **obsidian-markdown**, **obsidian-notes**, **obsidian-canvas**, **obsidian-bases** — para escribir bien en la bóveda.
+- **agent-reach** — lee y busca en YouTube *(subtítulos para resumir un video)*, GitHub y la web pública, sin cuentas.
+  Solo canales públicos: nada de cookies ni logins *(ver README, paso 10)*.
+- **acompanar-la-creatividad** — acompaña un boceto o una idea trabada **sin hacerla por vos**: pone la pregunta, la
+  restricción o el desvío.
+- **aprender-cualquier-tema** — enseña un tema nuevo con preguntas y repaso espaciado, no con explicaciones largas.
 - **lemo-opuscar** — cortos animados hechos con código, en 99 estilos, con música y voz. Para la portada en video de
   cada web y los videos de Maneki Neko. La biblioteca vive en `~/lemo-opuscar`, **fija en una versión revisada**: no la
   actualices ni la vuelvas a clonar sin charlarlo *(ver README, paso 9)*.
